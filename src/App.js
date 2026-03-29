@@ -1,15 +1,25 @@
-import logo from './logo.svg';
 import './App.css';
-
+import Myform from './Components/Myform/Myform';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-      </header>
+    <div>
+
+    {/* <NameForm/> */}
+    {/* <EssayForm/> */}
+
+    {/* <FlavorForm/> */}
+    {/* <UserForm /> */}
+
+    {/* <FileInput/> */}
+    {/* <CustomTextInput/> */}
+    {/* <CustomTextInput2/> */}
+
+    <Myform/>
+      
+
     </div>
   );
 }
 
 export default App;
- 

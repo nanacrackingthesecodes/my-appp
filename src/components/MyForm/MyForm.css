@@ -1,0 +1,17 @@
+.nonvalid
+{
+    background-color: rgb(211, 115, 213);
+    color: black;
+    border: 1px solid rgb(67, 37, 56);
+    border-radius: 5px;
+    margin: 6px;
+    padding: 3px;
+}
+.valid{
+    background-color: rgb(134, 25, 118);
+    color: black;
+    border: 1px solid rgb(50, 19, 43);
+    border-radius: 5px;
+    margin: 6px;
+    padding: 3px;
+}
