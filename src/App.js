@@ -1,23 +1,10 @@
 import './App.css';
-import Myform from './Components/Myform/Myform';
+import Myform from './Components/Myform';
 
 function App() {
   return (
     <div>
-
-    {/* <NameForm/> */}
-    {/* <EssayForm/> */}
-
-    {/* <FlavorForm/> */}
-    {/* <UserForm /> */}
-
-    {/* <FileInput/> */}
-    {/* <CustomTextInput/> */}
-    {/* <CustomTextInput2/> */}
-
-    <Myform/>
-      
-
+    <UserForm />
     </div>
   );
 }
